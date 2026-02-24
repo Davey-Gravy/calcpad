@@ -1,0 +1,84 @@
+@custom-media --dark (prefers-color-scheme: dark);
+
+:root {
+  /* Colors - Light */
+  --color-bg: #fafafa;
+  --color-bg-surface: #ffffff;
+  --color-bg-hover: #f0f0f0;
+  --color-text: #1a1a2e;
+  --color-text-muted: #6b7280;
+  --color-border: #e5e7eb;
+  --color-accent: #4f46e5;
+  --color-accent-light: #e0e7ff;
+  --color-result: #059669;
+  --color-result-bg: #ecfdf5;
+  --color-error: #dc2626;
+  --color-error-bg: #fef2f2;
+  --color-error-border: #fca5a5;
+
+  /* Spacing */
+  --block-padding: 12px 16px;
+  --block-gap: 4px;
+
+  /* Typography */
+  --font-ui: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-size-ui: 14px;
+  --font-size-math-input: 20px;
+  --font-size-math-result: 18px;
+  --font-size-status: 12px;
+
+  /* Borders */
+  --radius: 8px;
+  --radius-sm: 4px;
+  --border-focus: 2px solid var(--color-accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #1a1a2e;
+    --color-bg-surface: #232340;
+    --color-bg-hover: #2a2a4a;
+    --color-text: #e5e5e5;
+    --color-text-muted: #9ca3af;
+    --color-border: #374151;
+    --color-accent: #818cf8;
+    --color-accent-light: #312e81;
+    --color-result: #34d399;
+    --color-result-bg: #064e3b;
+    --color-error: #f87171;
+    --color-error-bg: #450a0a;
+    --color-error-border: #991b1b;
+  }
+}
+
+[data-theme="dark"] {
+  --color-bg: #1a1a2e;
+  --color-bg-surface: #232340;
+  --color-bg-hover: #2a2a4a;
+  --color-text: #e5e5e5;
+  --color-text-muted: #9ca3af;
+  --color-border: #374151;
+  --color-accent: #818cf8;
+  --color-accent-light: #312e81;
+  --color-result: #34d399;
+  --color-result-bg: #064e3b;
+  --color-error: #f87171;
+  --color-error-bg: #450a0a;
+  --color-error-border: #991b1b;
+}
+
+[data-theme="light"] {
+  --color-bg: #fafafa;
+  --color-bg-surface: #ffffff;
+  --color-bg-hover: #f0f0f0;
+  --color-text: #1a1a2e;
+  --color-text-muted: #6b7280;
+  --color-border: #e5e7eb;
+  --color-accent: #4f46e5;
+  --color-accent-light: #e0e7ff;
+  --color-result: #059669;
+  --color-result-bg: #ecfdf5;
+  --color-error: #dc2626;
+  --color-error-bg: #fef2f2;
+  --color-error-border: #fca5a5;
+}

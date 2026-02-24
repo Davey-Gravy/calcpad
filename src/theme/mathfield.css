@@ -1,0 +1,28 @@
+/* MathLive custom styling */
+math-field {
+  font-size: var(--font-size-math-input);
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--color-text);
+  flex: 1;
+  min-width: 0;
+  padding: 4px 0;
+}
+
+math-field::part(virtual-keyboard-toggle) {
+  display: none;
+}
+
+math-field::part(menu-toggle) {
+  display: none;
+}
+
+math-field:focus-within {
+  outline: none;
+}
+
+/* KaTeX result styling */
+.katex {
+  font-size: var(--font-size-math-result) !important;
+}
